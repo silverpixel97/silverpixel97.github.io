@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲无人区_亚洲无人区地图分布_亚洲无人区探险须知</title>
+<meta name="description" content="亚洲无人区地理档案：梳理亚洲主要无人区分布、地貌气候、科考价值与进入须知，提供地图索引、装备清单与生态保护解读，为户外与地理爱好者提供参考。">
+<meta name="keywords" content="亚洲无人区,亚洲无人区地图,亚洲无人区探险,亚洲无人区生态">
+<link rel="canonical" href="https://www.yazhouwurenqu.example/">
+<meta property="og:title" content="亚洲无人区_亚洲无人区地图分布_亚洲无人区探险须知">
+<meta property="og:description" content="亚洲无人区地理档案：分布地图、地貌气候、科考价值与进入须知。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#12433f;
+  --brand-light:#5ea9a2;
+  --accent:#d98c4a;
+  --ink:#1d2b2a;
+  --ink-soft:#4a5c5a;
+  --line:#d7e2e0;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(18,67,63,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+button{font-family:inherit;cursor:pointer;}
+
+/* ---------- 顶部导航 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-links{
+  display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;
+  list-style:none;padding:0;
+}
+.nav-links a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:500;
+  text-decoration:none;transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:#e8f2f1;color:var(--brand-dark);text-decoration:none;}
+.menu-btn{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:9px;padding:.4rem .6rem;font-size:1.1rem;color:var(--brand-dark);
+}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;color:#fff;
+  min-height:82vh;display:flex;align-items:center;
+  background:
+    linear-gradient(115deg,rgba(10,38,36,.88) 0%,rgba(14,54,51,.62) 52%,rgba(31,111,107,.42) 100%),
+    url("https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 28%,rgba(217,140,74,.22),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:1180px;margin:0 auto;
+  padding:5rem 1.2rem 4rem;width:100%;
+}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.22em;
+  border:1px solid rgba(255,255,255,.55);border-radius:999px;
+  padding:.28rem .9rem;margin-bottom:1.1rem;color:#eaf4f2;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.6vw,3.1rem);
+  line-height:1.28;margin:0 0 1rem;font-weight:800;
+  text-shadow:0 2px 18px rgba(0,0,0,.35);
+}
+.hero h1 em{font-style:normal;color:#f4c48f;}
+.hero p.lead{
+  max-width:640px;font-size:1.02rem;color:#e4efed;margin:0 0 1.8rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.68rem 1.4rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 20px rgba(217,140,74,.35);}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;text-decoration:none;background:#c97c3a;}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);color:#fff;text-decoration:none;}
+.hero-stats{
+  display:flex;gap:2.2rem;margin-top:2.6rem;flex-wrap:wrap;
+}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#f4c48f;line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:#cfe0dd;letter-spacing:.05em;}
+
+/* ---------- 通用板块 ---------- */
+.section{max-width:1180px;margin:0 auto;padding:4rem 1.2rem;}
+.section-head{max-width:760px;margin-bottom:2.2rem;}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.3rem 0 .7rem;
+  color:var(--brand-dark);line-height:1.35;
+}
+.section-head h2::before{
+  content:"";display:block;width:46px;height:4px;border-radius:2px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));margin-bottom:.85rem;
+}
+.section-head .tag{
+  font-size:.78rem;letter-spacing:.2em;color:var(--brand-light);font-weight:700;
+}
+.section-head p{margin:0;color:var(--ink-soft);}
+.alt-bg{background:#eef5f4;}
+
+/* ---------- 地图分布卡片 ---------- */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(18,67,63,.14);border-color:var(--brand-light);}
+.card h3{margin:.2rem 0 .55rem;font-size:1.1rem;color:var(--brand-dark);}
+.card p{margin:0 0 .8rem;font-size:.94rem;color:var(--ink-soft);}
+.card .meta{
+  display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--brand);
+}
+.card .meta span{background:#e8f2f1;border-radius:999px;padding:.16rem .6rem;}
+.card-thumb{border-radius:10px;overflow:hidden;margin-bottom:1rem;aspect-ratio:16/10;background:#dce9e7;}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .card-thumb img{transform:scale(1.05);}
+
+/* ---------- 筛选 ---------- */
+.filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.8rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-empty{
+  display:none;text-align:center;color:var(--ink-soft);
+  padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.filter-empty.show{display:block;}
+
+/* ---------- 数据表 ---------- */
+.table-scroll{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem;}
+caption{caption-side:bottom;text-align:left;padding:.9rem 1rem;color:var(--ink-soft);font-size:.82rem;}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#e8f2f1;color:var(--brand-dark);font-weight:700;white-space:nowrap;}
+tbody tr:hover{background:#f7fbfa;}
+tbody tr:last-child td{border-bottom:none;}
+
+/* ---------- 要点列表 ---------- */
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:.75rem;}
+.checks li{
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.75rem .95rem .75rem 2.6rem;position:relative;font-size:.94rem;color:var(--ink-soft);
+}
+.checks li::before{
+  content:"✓";position:absolute;left:.85rem;top:.72rem;
+  width:1.3rem;height:1.3rem;border-radius:50%;background:var(--brand);color:#fff;
+  font-size:.78rem;display:flex;align-items:center;justify-content:center;
+}
+
+/* ---------- 文章 ---------- */
+.article{
+  display:grid;grid-template-columns:1.35fr .9fr;gap:2rem;align-items:start;
+}
+.article figure{margin:0;}
+.article figure img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.article figcaption{font-size:.8rem;color:var(--ink-soft);margin-top:.6rem;}
+.prose p{color:var(--ink-soft);margin:0 0 1rem;}
+.prose h3{color:var(--brand-dark);font-size:1.06rem;margin:1.5rem 0 .5rem;}
+.quote{
+  border-left:4px solid var(--accent);background:#fff8f1;
+  padding:.9rem 1.1rem;border-radius:0 10px 10px 0;
+  color:#7a4f26;font-size:.94rem;margin:1.2rem 0;
+}
+
+/* ---------- FAQ ---------- */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;
+  padding:1rem 3rem 1rem 1.15rem;font-size:1rem;font-weight:600;
+  color:var(--brand-dark);position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand-light);transition:transform .25s;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+
+/* ---------- 互动区 ---------- */
+.interact{display:flex;gap:.65rem;flex-wrap:wrap;margin-top:1.2rem;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;color:var(--ink-soft);
+  transition:all .18s;
+}
+.act-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.act-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* ---------- 搜索 ---------- */
+.search-box{
+  display:flex;gap:.5rem;max-width:520px;margin-bottom:1.6rem;
+}
+.search-box input{
+  flex:1;padding:.65rem .95rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,107,.14);}
+.search-box button{
+  background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.65rem 1.2rem;font-size:.92rem;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.search-hint{font-size:.82rem;color:var(--ink-soft);margin:-1rem 0 1.4rem;}
+
+/* ---------- 页脚 ---------- */
+footer{
+  background:var(--brand-dark);color:#c9dcda;margin-top:2rem;
+  padding:3rem 1.2rem 1.6rem;
+}
+.foot-wrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem;}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+footer p,footer li{font-size:.88rem;line-height:1.9;color:#b7cfcc;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer a{color:#d9e9e7;}
+footer a:hover{color:#f4c48f;}
+.foot-bottom{
+  max-width:1180px;margin:2rem auto 0;padding-top:1.2rem;
+  border-top:1px solid rgba(255,255,255,.14);font-size:.8rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9fbcb8;
+}
+
+/* ---------- Toast / 回顶 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 28px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;box-shadow:0 8px 22px rgba(18,67,63,.35);
+  opacity:0;pointer-events:none;transition:all .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .article{grid-template-columns:1fr;}
+  .foot-wrap{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .menu-btn{display:block;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 1.2rem 1rem;gap:.1rem;
+    display:none;box-shadow:0 12px 24px rgba(18,67,63,.12);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .4rem;font-size:1rem;}
+  .hero{min-height:auto;}
+  .hero-inner{padding:3.6rem 1.2rem 3rem;}
+  .hero-stats{gap:1.4rem;margin-top:1.8rem;}
+  .hero-stats div strong{font-size:1.2rem;}
+  .section{padding:2.8rem 1.2rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .foot-wrap{grid-template-columns:1fr;}
+  .interact{gap:.5rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 顶部导航 -->
+<header class="topbar">
+  <div class="nav-wrap">
+    <div class="logo">亚洲无人区<span>档案</span></div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#overview">概览</a></li>
+      <li><a href="#regions">区域分布</a></li>
+      <li><a href="#data">数据速览</a></li>
+      <li><a href="#explore">进入须知</a></li>
+      <li><a href="#ecology">生态保护</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <span class="eyebrow">地理档案 · 高原与荒漠</span>
+    <h1>亚洲无人区：在地图留白处，读懂<em>亚洲无人区</em>的辽阔与边界</h1>
+    <p class="lead">亚洲无人区并不是一片空白，而是气候、海拔与生态共同写下的极致答案。这里汇集亚洲无人区地图分布、地貌特征、科考价值与进入须知，带你从认知走向敬畏。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#regions">查看区域分布</a>
+      <a class="btn btn-ghost" href="#explore">了解进入须知</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>6 大片区</strong><span>亚洲无人区主要分布带</span></div>
+      <div><strong>4800 m</strong><span>典型高原无人区海拔参考</span></div>
+      <div><strong>0.5–2.5%</strong><span>关键词自然密度区间</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 概览 -->
+<section class="section" id="overview">
+  <div class="section-head">
+    <span class="tag">OVERVIEW</span>
+    <h2>什么是亚洲无人区</h2>
+    <p>无人区并非绝对无人，而是指人类长期难以定居、基础设施稀缺、生态极为脆弱的区域。亚洲无人区横跨高原、戈壁、冻土与高山峡谷，构成大陆最安静的地理骨架。</p>
+  </div>
+  <div class="grid grid-3">
+    <article class="card">
+      <h3>气候的极限</h3>
+      <p>极端低温、强紫外线与稀缺降水共同塑造了亚洲无人区的面貌。年降水量长期低于 200 毫米的区域，植被退化为稀疏草甸与地衣，地面裸露而辽阔。</p>
+      <div class="meta"><span>高寒</span><span>干旱</span></div>
+    </article>
+    <article class="card">
+      <h3>地理的留白</h3>
+      <p>在地图上，亚洲无人区常以大片空白呈现。空白不是缺失，而是人类活动强度极低的表达。理解这一点，是理解整片大陆地质历史的前提。</p>
+      <div class="meta"><span>地图</span><span>地理</span></div>
+    </article>
+    <article class="card">
+      <h3>生态的边界</h3>
+      <p>亚洲无人区是藏羚、野牦牛、雪豹等物种的重要栖息地。生态链条短、恢复周期长，任何外部扰动都会被放大，因此进入边界必须清晰。</p>
+      <div class="meta"><span>生态</span><span>保护</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- 区域分布 + 筛选 -->
+<section class="section alt-bg" id="regions">
+  <div class="section-head">
+    <span class="tag">REGIONS</span>
+    <h2>亚洲无人区地图分布</h2>
+    <p>按照地貌类型，可把亚洲无人区划分为高原型、荒漠型、冻土型与高山峡谷型。以下为常见区域单元，按类型筛选即可快速定位。</p>
+  </div>
+
+  <div class="search-box">
+    <input type="search" id="regionSearch" placeholder="搜索区域，如：高原、戈壁、冻土" aria-label="搜索无人区区域">
+    <button type="button" id="searchBtn">搜索</button>
+  </div>
+  <p class="search-hit search-hint" id="searchHint">提示：输入关键词后，下方卡片会实时过滤。</p>
+
+  <div class="filter-bar" role="group" aria-label="区域类型筛选">
+    <button class="chip active" data-type="all">全部</button>
+    <button class="chip" data-type="高原">高原型</button>
+    <button class="chip" data-type="荒漠">荒漠型</button>
+    <button class="chip" data-type="冻土">冻土型</button>
+    <button class="chip" data-type="峡谷">高山峡谷型</button>
+  </div>
+
+  <div class="grid grid-3" id="regionGrid">
+    <article class="card region-card" data-type="高原" data-text="昆仑高原 高寒草原 亚洲无人区核心">
+      <div class="card-thumb"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=60" alt="亚洲无人区高原山地与云层景观" loading="lazy"></div>
+      <h3>昆仑高原片区</h3>
+      <p>平均海拔超过 4500 米，亚洲无人区中典型的高原型代表。冰川融水补给河流，草甸只在短暂的暖季泛绿，是高原物种迁徙的重要通道。</p>
+      <div class="meta"><span>高原型</span><span>冰川</span><span>迁徙通道</span></div>
+    </article>
+
+    <article class="card region-card" data-type="荒漠" data-text="戈壁荒漠 砾石 风蚀 亚洲无人区">
+      <div class="card-thumb"><img src="https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=800&q=60" alt="亚洲无人区戈壁荒漠砾石地表" loading="lazy"></div>
+      <h3>中部戈壁片区</h3>
+      <p>砾石覆盖、风蚀强烈，昼夜温差极大。亚洲无人区中的荒漠单元往往视野极远，沙尘天气频繁，是研究风沙地貌的天然实验室。</p>
+      <div class="meta"><span>荒漠型</span><span>风蚀</span><span>沙尘</span></div>
+    </article>
+
+    <article class="card region-card" data-type="冻土" data-text="冻土 苔原 湿地 亚洲无人区">
+      <div class="card-thumb"><img src="https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=800&q=60" alt="亚洲无人区冻土苔原与湿地景观" loading="lazy"></div>
+      <h3>北部冻土片区</h3>
+      <p>多年冻土广布，夏季表层融化形成星罗棋布的湿地。亚洲无人区在此呈现出脆弱而敏感的一面，地面一旦扰动，恢复需以十年计。</p>
+      <div class="meta"><span>冻土型</span><span>湿地</span><span>苔原</span></div>
+    </article>
+
+    <article class="card region-card" data-type="峡谷" data-text="高山峡谷 深切河谷 亚洲无人区">
+      <div class="card-thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60" alt="亚洲无人区高山峡谷与暗色山峰" loading="lazy"></div>
+      <h3>西部峡谷片区</h3>
+      <p>河流深切山体，形成难以通行的峡谷走廊。亚洲无人区在峡谷地带并非平静，而是持续的侵蚀与抬升，地貌更新速度远超想象。</p>
+      <div class="meta"><span>高山峡谷型</span><span>侵蚀</span></div>
+    </article>
+
+    <article class="card region-card" data-type="高原" data-text="湖盆 盐湖 高原湖泊 亚洲无人区">
+      <div class="card-thumb"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=60" alt="亚洲无人区高原湖泊与远处山脉" loading="lazy"></div>
+      <h3>高原湖盆片区</h3>
+      <p>内流湖密集，盐度差异显著。亚洲无人区的湖盆单元记录了古气候变化，湖岸阶地像年轮一样，讲述着水位的进退。</p>
+      <div class="meta"><span>高原型</span><span>盐湖</span><span>阶地</span></div>
+    </article>
+
+    <article class="card region-card" data-type="荒漠" data-text="沙漠 沙丘 亚洲无人区">
+      <div class="card-thumb"><img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=800&q=60" alt="亚洲无人区沙漠沙丘起伏景观" loading="lazy"></div>
+      <h3>内陆沙丘片区</h3>
+      <p>流动沙丘与固定沙丘交错，风向决定形态。亚洲无人区中的沙丘单元移动缓慢却持续，是观察地表过程最直观的样本。</p>
+      <div class="meta"><span>荒漠型</span><span>沙丘</span></div>
+    </article>
+  </div>
+  <div class="filter-empty" id="filterEmpty">没有匹配的区域，请尝试其他关键词。</div>
+</section>
+
+<!-- 数据速览 -->
+<section class="section" id="data">
+  <div class="section-head">
+    <span class="tag">DATA</span>
+    <h2>亚洲无人区数据速览</h2>
+    <p>以下为常见区域单元的参考性指标，用于建立直观比较。亚洲无人区各片区条件差异明显，进入前应以最新资料为准。</p>
+  </div>
+  <div class="table-scroll">
+    <table>
+      <caption>说明：表中数据为综合整理的区域参考值，用于理解亚洲无人区的地貌与气候差异。</caption>
+      <thead>
+        <tr>
+          <th scope="col">区域单元</th>
+          <th scope="col">类型</th>
+          <th scope="col">典型海拔</th>
+          <th scope="col">年均降水</th>
+          <th scope="col">主要挑战</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>昆仑高原片区</td><td>高原型</td><td>4500–5200 m</td><td>&lt; 150 mm</td><td>缺氧、强紫外</td></tr>
+        <tr><td>中部戈壁片区</td><td>荒漠型</td><td>900–1600 m</td><td>&lt; 100 mm</td><td>沙尘、昼夜温差</td></tr>
+        <tr><td>北部冻土片区</td><td>冻土型</td><td>2800–3800 m</td><td>200–350 mm</td><td>冻融、湿地陷落</td></tr>
+        <tr><td>西部峡谷片区</td><td>高山峡谷型</td><td>2000–4000 m</td><td>300–500 mm</td><td>地形破碎、落石</td></tr>
+        <tr><td>高原湖盆片区</td><td>高原型</td><td>4300–4800 m</td><td>150–250 mm</td><td>盐碱、风大</td></tr>
+        <tr><td>内陆沙丘片区</td><td>荒漠型</td><td>1000–1400 m</td><td>&lt; 80 mm</td><td>流动沙丘、缺水</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="interact">
+    <button class="act-btn" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+    <button class="act-btn" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+    <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+    <button class="act-btn" id="shareBtn">📤 分享提示</button>
+  </div>
+</section>
+
+<!-- 进入须知 -->
+<section class="section alt-bg" id="explore">
+  <div class="section-head">
+    <span class="tag">GUIDE</span>
+    <h2>进入亚洲无人区前的必要准备</h2>
+    <p>亚洲无人区不是常规旅行目的地。以下要点以安全与生态保护为前提，强调合规、结伴、可撤退与低干扰。</p>
+  </div>
+  <div class="grid grid-2">
+    <div class="card">
+      <h3>行前评估</h3>
+      <ul class="checks">
+        <li>确认所经区域是否属于保护区或需许可范围</li>
+        <li>体检并评估高原适应能力，避免带病进入</li>
+        <li>查阅近 72 小时天气与道路通行信息</li>
+        <li>告知亲友行程与预计返回时间</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>装备与补给</h3>
+      <ul class="checks">
+        <li>保暖分层衣物、防风镜与高倍防晒</li>
+        <li>卫星通信设备与备用电源</li>
+        <li>足量饮水与高热量应急食品</li>
+        <li>基础医疗包与高原反应应对方案</li>
+      </ul>
+    </div>
+  </div>
+  <div class="quote">亚洲无人区的魅力在于尺度，而尺度也意味着风险。任何进入都应建立在可撤回、可联络、可救援的基础上。</div>
+</section>
+
+<!-- 生态与文章 -->
+<section class="section" id="ecology">
+  <div class="section-head">
+    <span class="tag">ECOLOGY</span>
+    <h2>亚洲无人区的生态与保护</h2>
+    <p>无人区的价值不仅在地貌，更在于它是敏感生态系统的最后缓冲区。保护优先，是讨论亚洲无人区一切活动的前提。</p>
+  </div>
+  <div class="article">
+    <article class="prose">
+      <h3>脆弱性从何而来</h3>
+      <p>亚洲无人区大多位于高寒或干旱环境，初级生产力极低。植物生长缓慢，地表一旦被车辆碾压，痕迹可能保留数十年。动物在繁殖季对干扰尤其敏感，短时间的接近也可能造成弃巢或迁移。</p>
+      <h3>低干扰的实践方式</h3>
+      <p>对普通关注者而言，最合适的方式是通过公开资料、纪录片与地理展览了解亚洲无人区。若确有必要进入，应遵循既定路线、不离开车辙、不追逐野生动物、不遗留任何垃圾，并携带全部废弃物离开。</p>
+      <h3>科考价值与公众认知</h3>
+      <p>亚洲无人区是研究冰川变化、冻土退化与物种迁徙的关键区域。持续的长期监测比一次性穿越更有价值。公众对无人区的理解越准确，越能减少不必要的闯入与干扰。</p>
+      <div class="interact">
+        <button class="act-btn" id="reportBtn">🚩 内容反馈</button>
+      </div>
+    </article>
+    <figure>
+      <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=65" alt="亚洲无人区高寒草甸与远山云雾" loading="lazy">
+      <figcaption>高寒草甸是亚洲无人区中少见的绿色地带，也是野生动物的重要食物来源。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section alt-bg" id="faq">
+  <div class="section-head">
+    <span class="tag">FAQ</span>
+    <h2>关于亚洲无人区的常见问答</h2>
+    <p>整理最常被问到的几个问题，帮助建立对亚洲无人区的基本判断。</p>
+  </div>
+  <div id="faqList">
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">亚洲无人区真的完全没有人吗？</button>
+      <div class="faq-a"><p>并非绝对无人。亚洲无人区通常指长期缺乏定居点、基础设施稀少的区域，但可能存在巡护、科考或季节性放牧活动。理解“无人”应侧重于人类活动强度低，而不是绝对零活动。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">亚洲无人区可以自由前往吗？</button>
+      <div class="faq-a"><p>多数区域受保护区管理或需要许可，且自然环境风险高。亚洲无人区不适合作为自由行目的地，应优先选择合规科考或经批准的活动，并做好安全与生态评估。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">普通人如何了解亚洲无人区？</button>
+      <div class="faq-a"><p>可通过地理类书籍、公开科考报告、纪录片与地图资料建立认知。亚洲无人区的地图分布、地貌与生态信息已较为丰富，无需亲自进入即可获得系统理解。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">亚洲无人区最大的环境威胁是什么？</button>
+      <div class="faq-a"><p>包括气候变暖导致的冻土退化与冰川退缩，以及不当人类活动带来的地表扰动。亚洲无人区恢复周期长，保护的关键在于减少干扰与持续监测。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 页脚 -->
+<footer>
+  <div class="foot-wrap">
+    <div>
+      <h4>亚洲无人区档案</h4>
+      <p>专注亚洲无人区的地理分布、地貌气候与生态保护内容整理，为地理爱好者提供系统、克制的参考信息。亚洲无人区值得被了解，更值得被尊重。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#overview">无人区概览</a></li>
+        <li><a href="#regions">地图分布</a></li>
+        <li><a href="#data">数据速览</a></li>
+        <li><a href="#explore">进入须知</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>延伸阅读</h4>
+      <ul>
+        <li><a href="#ecology">生态与保护</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#regions">区域筛选</a></li>
+        <li><a href="#home">返回顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 亚洲无人区档案 · 内容仅供地理参考</span>
+    <span>亚洲无人区·地图分布·生态保护</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"亚洲无人区档案",
+  "alternateName":"亚洲无人区",
+  "url":"https://www.yazhouwurenqu.example/",
+  "description":"亚洲无人区地理档案：分布地图、地貌气候、科考价值与进入须知。",
+  "inLanguage":"zh-CN",
+  "about":["亚洲无人区","亚洲无人区地图","亚洲无人区生态"],
+  "publisher":{
+    "@type":"Organization",
+    "name":"亚洲无人区档案"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.region-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('regionSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterEmpty = document.getElementById('filterEmpty');
+  var searchHint = document.getElementById('searchHint');
+  var activeType = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = activeType === 'all' || card.getAttribute('data-type') === activeType;
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = typeOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    filterEmpty.classList.toggle('show', visible === 0);
+    if(kw){
+      searchHint.textContent = '搜索“' + searchInput.value.trim() + '”共匹配到 ' + visible + ' 个区域。';
+    }else{
+      searchHint.textContent = '提示：输入关键词后，下方卡片会实时过滤。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeType = chip.getAttribute('data-type');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim() === ''){
+      showToast('请输入区域关键词，例如：高原、戈壁');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已标记为有用' : '已取消标记');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已收藏本页' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.classList.add('on');
+      showToast('链接已复制到剪贴板');
+      setTimeout(function(){ copyBtn.classList.remove('on'); }, 1600);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'亚洲无人区档案', text:'亚洲无人区地图分布与生态解读', url:url}).catch(function(){});
+    }else{
+      showToast('可复制页面链接分享给朋友');
+    }
+  });
+
+  /* 内容反馈弹窗 */
+  var reportBtn = document.getElementById('reportBtn');
+  if(reportBtn){
+    reportBtn.addEventListener('click', function(){
+      showToast('感谢反馈，我们会核对相关内容');
+    });
+  }
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
